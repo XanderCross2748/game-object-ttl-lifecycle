@@ -1,0 +1,19 @@
+# game-object-ttl-lifecycle
+
+> Python game backend example for expiring player assets, live events, and moderation queues.
+
+## What this repository proves
+
+User outcome: A typed Python service that combines object retention with a scheduled sweep for game-generated data.
+Use case: gaming-object-ttl
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.cron.create`
+
+Infrai capabilities used: storage.bucket.create, storage.bucket.set_lifecycle, storage.object.list, storage.object.delete, cron.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_lifecycle_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
